@@ -43,7 +43,11 @@
 }
 </style>
 
-<div id="toc_container" class="toc_transparent no_bullets"><p class="toc_title">AWS Security Scanners</p><ul class="toc_list"><li><a href="#1-Alien-Vault">1. Alien Vault</a></li><li><a href="#2-CloudSploit">2. CloudSploit</a></li><li><a href="#3-Evident">3. Evident</a></li><li><a href="#4-Threat-Stack">4. Threat Stack</a></li><li><a href="#5-Detectify">5. Detectify</a></li><li><a href="#6-Skyhigh">6. Skyhigh</a></li><li><a href="#7-Qualys">7. Qualys</a></li><li><a href="#8-Scout2">8. Scout2</a></li><li><a href="#9-Alert-Logic">9. Alert Logic</a></li><li><a href="#10-AWS-Trusted-Advisor">10. AWS Trusted Advisor</a></li><li><a href="#11-Security-Monkey">11. Security Monkey</a></li></ul></div>
+<div style="background-color:#e5e5e5;padding:15px;text-align:center;">
+  <h1> AWS Security Scanners </h1>
+</div>
+
+<div id="toc_container" class="toc_transparent no_bullets"> <ul class="toc_list"><li><a href="#1-Alien-Vault">1. Alien Vault</a></li><li><a href="#2-CloudSploit">2. CloudSploit</a></li><li><a href="#3-Evident">3. Evident</a></li><li><a href="#4-Threat-Stack">4. Threat Stack</a></li><li><a href="#5-Detectify">5. Detectify</a></li><li><a href="#6-Skyhigh">6. Skyhigh</a></li><li><a href="#7-Qualys">7. Qualys</a></li><li><a href="#8-Scout2">8. Scout2</a></li><li><a href="#9-Alert-Logic">9. Alert Logic</a></li><li><a href="#10-AWS-Trusted-Advisor">10. AWS Trusted Advisor</a></li><li><a href="#11-Security-Monkey">11. Security Monkey</a></li></ul></div>
 <h2><span id="1-Alien-Vault">1. Alien Vault</span></h2>
 <p><a href="https://www.alienvault.com/solutions/aws-siem" rel="nofollow noopener" target="_blank">Alien Vault USM</a> (Unified Security Management), one of the market leaders in SIEM (Security Information and Event management) solution for AWS.</p>
 <p>USM is a single security monitoring platform to provide visibility of what&#8217;s happening so you can take full control of AWS cloud and manage risk.</p>
