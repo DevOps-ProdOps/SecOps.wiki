@@ -4,7 +4,44 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+* {
+  box-sizing: border-box;
+}
+.menu {
+  float:left;
+  width:20%;
+  text-align:center;
+}
+.menu a {
+  background-color:#e5e5e5;
+  padding:8px;
+  margin-top:7px;
+  display:block;
+  width:100%;
+  color:black;
+}
+.main {
+  float:left;
+  width:60%;
+  padding:0 20px;
+}
+.right {
+  background-color:#e5e5e5;
+  float:left;
+  width:20%;
+  padding:15px;
+  margin-top:7px;
+  text-align:center;
+}
 
+@media only screen and (max-width:620px) {
+  /* For mobile phones: */
+  .menu, .main, .right {
+    width:100%;
+  }
+}
+</style>
 
 <div id="toc_container" class="toc_transparent no_bullets"><p class="toc_title">AWS Security Scanners</p><ul class="toc_list"><li><a href="#1-Alien-Vault">1. Alien Vault</a></li><li><a href="#2-CloudSploit">2. CloudSploit</a></li><li><a href="#3-Evident">3. Evident</a></li><li><a href="#4-Threat-Stack">4. Threat Stack</a></li><li><a href="#5-Detectify">5. Detectify</a></li><li><a href="#6-Skyhigh">6. Skyhigh</a></li><li><a href="#7-Qualys">7. Qualys</a></li><li><a href="#8-Scout2">8. Scout2</a></li><li><a href="#9-Alert-Logic">9. Alert Logic</a></li><li><a href="#10-AWS-Trusted-Advisor">10. AWS Trusted Advisor</a></li><li><a href="#11-Security-Monkey">11. Security Monkey</a></li></ul></div>
 <h2><span id="1-Alien-Vault">1. Alien Vault</span></h2>
