@@ -105,29 +105,8 @@
 <div class="elementor-widget-wrap">
 <div class="elementor-element elementor-element-870bfc8 elementor-widget elementor-widget-uael-fancy-heading" data-id="870bfc8" data-element_type="widget" data-widget_type="uael-fancy-heading.default">
 <div class="elementor-widget-container">
-<div class="uael-module-content uael-fancy-text-node" data-animation="slide" data-speed="500" data-pause="2000" data-mousepause="1" data-strings="[&quot;Fast?&quot;,&quot;Slow?&quot;,&quot;Secure?&quot;,&quot;Mobile-ready?&quot;,&quot;SEO-ready?&quot;,&quot;Following Best-practices?&quot;,&quot;Optimized for Performance?&quot;]">
+
 <h3 class="uael-fancy-text-wrap uael-fancy-text-slide">
-<span class="uael-fancy-heading uael-fancy-text-prefix">Is Your Website</span>
-<span class="uael-fancy-stack">
-<span class="uael-fancy-heading uael-fancy-text-main uael-slide-main uael-adjust-width">
-<span class="uael-slide-main_ul">
-<span class="uael-slide-block"><span class="uael-slide_text">Fast?</span>
-</span>
-<span class="uael-slide-block"><span class="uael-slide_text">Slow?</span>
-</span>
-<span class="uael-slide-block"><span class="uael-slide_text">Secure?</span>
-</span>
-<span class="uael-slide-block"><span class="uael-slide_text">Mobile-ready?</span>
-</span>
-<span class="uael-slide-block"><span class="uael-slide_text">SEO-ready?</span>
-</span>
-<span class="uael-slide-block"><span class="uael-slide_text">Following Best-practices?</span>
-</span>
-<span class="uael-slide-block"><span class="uael-slide_text">Optimized for Performance?</span>
-</span>
-</span>
-</span>
-</span>
 </h3> </div>
 </div>
 </div>
