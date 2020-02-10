@@ -165,7 +165,7 @@
 </div>
 </div>
 </div></section>
-</div></main></div></div><div id="footer" class="footer-widgets"><h2 class="genesis-sidebar-title screen-reader-text">Footer</h2><div class="flexible-widgets widget-area widget-odd"><div class="wrap"><section id="elementor-library-2" class="widget widget_elementor-library"><div class="widget-wrap"> <div data-elementor-type="section" data-elementor-id="29156" class="elementor elementor-29156" data-elementor-settings="[]">
+</div></main></div></div>
 <div class="elementor-inner">
 <div class="elementor-section-wrap">
 <section class="elementor-element elementor-element-2d5501e8 elementor-section-content-middle elementor-section-stretched elementor-section-boxed elementor-section-height-default elementor-section-height-default elementor-section elementor-top-section" data-id="2d5501e8" data-element_type="section" data-settings="{&quot;stretch_section&quot;:&quot;section-stretched&quot;}">
