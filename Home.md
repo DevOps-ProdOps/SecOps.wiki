@@ -132,9 +132,7 @@
 </div>
 </div>
 <div class="elementor-element elementor-element-850ac34 elementor-widget elementor-widget-text-editor" data-id="850ac34" data-element_type="widget" data-widget_type="text-editor.default">
-<div class="elementor-widget-container">
-<div class="elementor-text-editor elementor-clearfix"><p>Modern tool for modern site. </p><p>Geekflare Audit tool let you quickly find out how does your site perform against <b>best practices</b>, <b>performance</b> and <b>SEO</b>. With the responsive and detailed request waterfall, you can inspect how does your webpage load and improve. </p></div>
-</div>
+
 </div>
 <div class="elementor-element elementor-element-c8b5e88 elementor-widget elementor-widget-shortcode" data-id="c8b5e88" data-element_type="widget" data-widget_type="shortcode.default">
 <div class="elementor-widget-container">
