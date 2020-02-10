@@ -175,12 +175,7 @@
 <div class="elementor-column-wrap  elementor-element-populated">
 <div class="elementor-widget-wrap">
 <div class="elementor-element elementor-element-2bb55d7f elementor-widget elementor-widget-heading" data-id="2bb55d7f" data-element_type="widget" data-widget_type="heading.default">
-<div class="elementor-widget-container">
-<h2 class="elementor-heading-title elementor-size-default">Power Your Business</h2> </div>
-</div>
-<div class="elementor-element elementor-element-275820f elementor-widget elementor-widget-text-editor" data-id="275820f" data-element_type="widget" data-widget_type="text-editor.default">
-<div class="elementor-widget-container">
-<div class="elementor-text-editor elementor-clearfix"><p style="text-align: center;">Choosing the right product and service is essential to run an online business. Here are some of the tools and services to help your business grow.</p></div>
+
 </div>
 </div>
 <section class="elementor-element elementor-element-27c18a85 elementor-section-boxed elementor-section-height-default elementor-section-height-default elementor-section elementor-inner-section" data-id="27c18a85" data-element_type="section">
